@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.32](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.31...v1.3.32) (2026-12-04)
+
+
+### Dependencies
+
+* **deps:** update alpine docker tag to v3.25 ([45854ab](https://github.com/michael-grosshaeuser/rac_font_init/commit/45854ab6ba0f22d30b0a2768daf672aafa71f5ae))
+
 ## [1.3.31](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.30...v1.3.31) (2026-11-27)
 
 

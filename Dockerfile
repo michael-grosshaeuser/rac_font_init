@@ -11,7 +11,7 @@ ARG BASE_IMAGE=gcr.io/distroless/base-debian13:latest@sha256:c2a088eab6618548f6f
 # of this stage.
 FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS image-verifier
 ARG BASE_IMAGE
-RUN apk add -u --no-cache cosign=~3.0 \
+RUN apk add -u --no-cache cosign=~3.1 \
   && cosign verify $BASE_IMAGE \
   --certificate-identity keyless@distroless.iam.gserviceaccount.com \
   --certificate-oidc-issuer https://accounts.google.com \

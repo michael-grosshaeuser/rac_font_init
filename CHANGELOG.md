@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.32](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.31...v1.3.32) (2026-12-07)
+
+
+### Dependencies
+
+* **deps:** update alpine docker tag to v3.25 ([45854ab](https://github.com/michael-grosshaeuser/rac_font_init/commit/45854ab6ba0f22d30b0a2768daf672aafa71f5ae))
+* **deps:** update gcc:16.2.0-trixie docker digest to 05005d4 ([eb68812](https://github.com/michael-grosshaeuser/rac_font_init/commit/eb6881218cd48def1bdccb83c57343bbe258ebf1))
+* **deps:** update gcr.io/distroless/base-debian13:latest docker digest to c2a088e ([69d8038](https://github.com/michael-grosshaeuser/rac_font_init/commit/69d8038fd07b221943900a7bfccae6903399d453))
+
 ## [1.3.31](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.30...v1.3.31) (2026-11-27)
 
 

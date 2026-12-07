@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.33](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.32...v1.3.33) (2026-12-07)
+
+
+### Bugfixes
+
+* update cosign package ([9f1c4f6](https://github.com/michael-grosshaeuser/rac_font_init/commit/9f1c4f65b23c0ddbf6049674e231571f4822c9da))
+
 ## [1.3.32](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.31...v1.3.32) (2026-12-07)
 
 

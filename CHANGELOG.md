@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.34](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.33...v1.3.34) (2026-12-10)
+
+
+### Dependencies
+
+* **deps:** update gcr.io/distroless/base-debian13:latest docker digest to 923cd61 ([a29c629](https://github.com/michael-grosshaeuser/rac_font_init/commit/a29c629fe00c3ee9c0957ca4a5edac01b5bc00b4))
+
 ## [1.3.33](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.32...v1.3.33) (2026-12-07)
 
 

@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.35](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.34...v1.3.35) (2026-12-18)
+
+
+### Dependencies
+
+* **deps:** update alpine:3.25 docker digest to deacde4 ([9841147](https://github.com/michael-grosshaeuser/rac_font_init/commit/98411475478b0b75b27e55c71b84caed25451eea))
+* **deps:** update gcc:16.2.0-trixie docker digest to 5fa3bd5 ([fcffd21](https://github.com/michael-grosshaeuser/rac_font_init/commit/fcffd2141762347f2cd648bda8802c46b0aede17))
+* **deps:** update gcc:16.2.0-trixie docker digest to ddbf0b2 ([bba2b8d](https://github.com/michael-grosshaeuser/rac_font_init/commit/bba2b8da85819bde0eac074d4d820fd32e113c1a))
+
 ## [1.3.34](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.33...v1.3.34) (2026-12-10)
 
 

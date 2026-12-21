@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.3.36](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.35...v1.3.36) (2026-12-21)
+
+
+### Dependencies
+
+* **deps:** update gcc:16.2.0-trixie docker digest to 806a70e ([5de7611](https://github.com/michael-grosshaeuser/rac_font_init/commit/5de7611815f94152d44c3fd32e06fa0ad0034583))
+
 ## [1.3.35](https://github.com/michael-grosshaeuser/rac_font_init/compare/v1.3.34...v1.3.35) (2026-12-18)
 
 

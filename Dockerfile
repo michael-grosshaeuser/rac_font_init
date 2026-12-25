@@ -19,7 +19,7 @@ RUN apk add -u --no-cache cosign=~3.1 \
 
 ################################################################################
 # Create a stage for building/compiling the application.
-FROM --platform=$BUILDPLATFORM gcc:16.2.0-trixie@sha256:806a70e45f87f28a7b559d9344395639c3a4498dc917228cb1d098456c292fd9 AS build
+FROM --platform=$BUILDPLATFORM gcc:16.2.0-trixie@sha256:e2338072078aed0635b9e06de17d9fe2692adbd6d86515523e9f7cb635dc2e34 AS build
 
 ARG TARGETPLATFORM
 ARG BUILDPLATFORM
